@@ -18,14 +18,14 @@
   "homepage": "https://github.com/HenrikStavnem/tcg-order#readme",
   "devDependencies": {
     "gulp": "^5.0.0",
-    "gulp-babel": "^8.0.0",
+    "gulp-babel": "^8.1.0",
     "gulp-concat": "^2.6.1",
     "gulp-sass": "^5.1.0",
     "gulp-uglify": "^3.0.2"
   },
   "dependencies": {
-    "@babel/core": "^7.17.5",
-    "@babel/preset-env": "^7.16.11",
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
     "del": "^8.0.1",
     "sass": "^1.49.9"
   }
